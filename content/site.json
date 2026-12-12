@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "name": "MIXAL ARTLAND",
+    "artist": "MIXAL.ARTIST",
+    "tagline": "Be an artist to the end and beyond.",
+    "motto": "A World Beyond the Ordinary."
+  },
+  "quotes": [
+    {
+      "en": "Art is a way of finding a world where none existed before.",
+      "ar": "الفن طريقة لاكتشاف عالم لم يكن موجودًا من قبل."
+    },
+    {
+      "en": "Every creation begins with the courage to imagine.",
+      "ar": "كل إبداع يبدأ بشجاعة الخيال."
+    },
+    {
+      "en": "Leave a little wonder in everything you make.",
+      "ar": "اتركي شيئًا من الدهشة في كل ما تصنعين."
+    }
+  ],
+  "categories": [
+    {
+      "id": "academic",
+      "en": "Academic Portfolio & CV",
+      "ar": "الملف الأكاديمي والسيرة الذاتية",
+      "icon": "✧",
+      "desc_en": "Academic work, achievements and the artist’s CV.",
+      "desc_ar": "الأعمال الأكاديمية والإنجازات والسيرة الذاتية."
+    },
+    {
+      "id": "graduation",
+      "en": "Graduation Project",
+      "ar": "مشروع التخرج",
+      "icon": "✦",
+      "desc_en": "The central academic art project and its process.",
+      "desc_ar": "المشروع الفني الأكاديمي ومراحل تنفيذه."
+    },
+    {
+      "id": "oil",
+      "en": "Oil Painting",
+      "ar": "التصوير الزيتي",
+      "icon": "◈",
+      "desc_en": "Oil paintings, studies and finished canvases.",
+      "desc_ar": "اللوحات الزيتية والدراسات والأعمال المكتملة."
+    },
+    {
+      "id": "ceramics",
+      "en": "Ceramics",
+      "ar": "الخزف",
+      "icon": "❖",
+      "desc_en": "Clay forms, ceramic objects and experiments.",
+      "desc_ar": "التشكيلات الطينية والأعمال والتجارب الخزفية."
+    },
+    {
+      "id": "handmade",
+      "en": "Handmade Art",
+      "ar": "الأعمال اليدوية",
+      "icon": "✧",
+      "desc_en": "Handcrafted work and mixed-material explorations.",
+      "desc_ar": "المشغولات اليدوية والتجارب بخامات متنوعة."
+    },
+    {
+      "id": "photography",
+      "en": "Photography",
+      "ar": "التصوير الفوتوغرافي",
+      "icon": "◎",
+      "desc_en": "Photographic studies and visual compositions.",
+      "desc_ar": "التجارب الفوتوغرافية والتكوينات البصرية."
+    },
+    {
+      "id": "animation",
+      "en": "Animation",
+      "ar": "الرسوم المتحركة",
+      "icon": "✺",
+      "desc_en": "Animation projects and motion experiments.",
+      "desc_ar": "مشروعات التحريك والتجارب الحركية."
+    },
+    {
+      "id": "graphic",
+      "en": "Graphic Design",
+      "ar": "التصميم الجرافيكي",
+      "icon": "⌘",
+      "desc_en": "Posters, visual identities and digital design.",
+      "desc_ar": "الملصقات والهويات البصرية والتصميم الرقمي."
+    },
+    {
+      "id": "about",
+      "en": "About the Artist",
+      "ar": "عن الفنانة",
+      "icon": "❂",
+      "desc_en": "The artist’s story, interests and creative practice.",
+      "desc_ar": "نبذة عن الفنانة واهتماماتها وممارستها الإبداعية."
+    }
+  ],
+  "artworks": [],
+  "projects": [],
+  "guestbook": []
+}
