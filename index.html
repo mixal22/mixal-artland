@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="MIXAL ARTLAND — A World Beyond the Ordinary.">
+  <title>MIXAL ARTLAND — MIXAL.ARTIST</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MIXAL.ARTIST home">
+      <img src="assets/mixal-artist-logo-from-approved-reference.png" alt="MIXAL.ARTIST original logo">
+    </a>
+    <div class="top-actions">
+      <button id="langToggle" class="lang-toggle" type="button">العربية</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section id="home" class="home-section">
+      <div class="hero-copy">
+        <p class="eyebrow">A PERSONAL ART UNIVERSE</p>
+        <h1>MIXAL ARTLAND</h1>
+        <p class="tagline">Be an artist to the end and beyond.</p>
+        <div class="ornament">✧ ───────── ❖ ───────── ✧</div>
+        <p class="motto">A World Beyond the Ordinary.</p>
+      </div>
+
+      <div class="map-choices">
+        <button class="map-choice old-choice" data-open-map="old" type="button">
+          <img src="assets/old-map-reference.png" alt="Antique illustrated Old Map">
+          <span class="choice-shade"></span>
+          <span class="choice-label"><small>THE ANTIQUE ATLAS</small><strong>OLD MAP</strong><em>Enter the forgotten world</em></span>
+        </button>
+        <button class="map-choice star-choice" data-open-map="star" type="button">
+          <img src="assets/star-map-reference.png" alt="Midnight blue celestial Star Map">
+          <span class="choice-shade"></span>
+          <span class="choice-label"><small>THE CELESTIAL ATLAS</small><strong>STAR MAP</strong><em>Wander beyond the stars</em></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="home-extra">
+      <div class="section-heading">
+        <span class="eyebrow" data-en="WORDS FROM THE ARTIST" data-ar="كلمات من الفنانة">WORDS FROM THE ARTIST</span>
+        <h2 data-en="A thought to keep" data-ar="عبارة تستحق التأمل">A thought to keep</h2>
+      </div>
+      <div class="quote-panel">
+        <span class="quote-mark">“</span>
+        <p id="quoteText">Art is a way of finding a world where none existed before.</p>
+        <button id="nextQuote" class="text-button" type="button" data-en="Discover another quote ↗" data-ar="اكتشفي عبارة أخرى ↗">Discover another quote ↗</button>
+      </div>
+    </section>
+
+    <section class="guestbook-section" id="guestbook">
+      <div class="section-heading">
+        <span class="eyebrow" data-en="GUESTBOOK" data-ar="دفتر الزوار">GUESTBOOK</span>
+        <h2 data-en="Leave a little note" data-ar="اتركوا كلمة جميلة">Leave a little note</h2>
+        <p data-en="Messages appear here only after the artist approves them." data-ar="لا تظهر الرسائل هنا إلا بعد مراجعة الفنانة والموافقة عليها.">Messages appear here only after the artist approves them.</p>
+      </div>
+      <form id="guestForm" class="guest-form">
+        <label><span data-en="Your name" data-ar="اسمك">Your name</span><input name="name" required maxlength="60" placeholder="Name / الاسم"></label>
+        <label><span data-en="Your message" data-ar="رسالتك">Your message</span><textarea name="message" required maxlength="600" rows="4" placeholder="Write your impression... / اكتبي انطباعك..."></textarea></label>
+        <button class="gold-button" type="submit" data-en="Submit for review" data-ar="إرسال للمراجعة">Submit for review</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+      <div id="approvedMessages" class="approved-messages"></div>
+    </section>
+    <footer class="footer">
+      <div class="footer-brand">MIXAL.ARTIST <span>✧</span> MIXAL ARTLAND</div>
+      <p>A World Beyond the Ordinary.</p>
+      <small>© <span id="year"></span> MIXAL.ARTIST. All rights reserved.</small>
+    </footer>
+  </main>
+
+  <section id="mapView" class="map-view hidden">
+    <div class="map-topline">
+      <button class="back-button" id="backHome" type="button">← <span data-en="Return to the entrance" data-ar="العودة إلى المدخل">Return to the entrance</span></button>
+      <span id="mapTypeLabel">OLD MAP</span>
+    </div>
+    <div class="map-intro">
+      <p class="eyebrow" id="mapEyebrow">THE ANTIQUE ATLAS</p>
+      <h1 id="mapTitle">OLD MAP</h1>
+      <p id="mapDescription">Follow the hidden paths and discover the artistic destinations.</p>
+    </div>
+    <div id="mapCanvas" class="map-canvas">
+      <div class="map-path"></div>
+      <div id="mapNodes" class="map-nodes"></div>
+    </div>
+    <footer class="footer compact-footer">
+      <div class="footer-brand">MIXAL.ARTIST <span>✧</span> MIXAL ARTLAND</div>
+      <p>A World Beyond the Ordinary.</p>
+    </footer>
+  </section>
+
+  <section id="categoryView" class="category-view hidden">
+    <div class="map-topline">
+      <button class="back-button" id="backMap" type="button">← <span data-en="Back to map" data-ar="العودة إلى الخريطة">Back to map</span></button>
+      <span>MIXAL ARTLAND</span>
+    </div>
+    <div class="category-hero">
+      <p class="eyebrow">MIXAL.ARTIST</p>
+      <h1 id="categoryTitle">Academic Portfolio & CV</h1>
+      <p id="categoryDescription"></p>
+    </div>
+    <div id="categoryContent" class="art-grid"></div>
+    <footer class="footer compact-footer"><div class="footer-brand">MIXAL.ARTIST <span>✧</span> MIXAL ARTLAND</div></footer>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
